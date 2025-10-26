@@ -1,0 +1,36 @@
+# FastAPI and ASGI server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# HTTP client for API calls
+httpx==0.25.2
+
+# Runway ML SDK
+runwayml>=3.20.0
+
+# Data validation and settings
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Environment variable management
+python-dotenv==1.0.0
+
+# File handling and uploads
+python-multipart==0.0.6
+
+# AWS S3 support (optional)
+boto3==1.34.0
+
+# Image processing (optional)
+Pillow==10.1.0
+
+# Development and testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2  # For testing HTTP clients
+
+# Logging and monitoring
+structlog==23.2.0
+
+# Additional utilities
+python-json-logger==2.0.7
